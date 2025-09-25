@@ -1,0 +1,9 @@
+a=int("enter a num:")
+if(a%4==0 and a%5==0):
+    print("num is div by both 4 and 5")
+elif(a%4==0):
+    print("num is div by only 4")
+elif(a%5==0):
+    print("num is div by only 5")
+else:
+     print("not div by both 4 and 5")

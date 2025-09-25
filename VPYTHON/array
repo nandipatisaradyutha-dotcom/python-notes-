@@ -1,0 +1,83 @@
+import array
+nums = array.array('i',[1,2,3,4,5,6,7,8,9,10])
+# insert(index,value)
+nums.insert(1,10)
+print(nums)
+
+# removing elements
+nums.remove(8)
+print(nums)
+
+# Remove element by Index
+del nums[0]
+print(nums)
+
+numbers = array.array('i',[1,2,3,4,5])
+print(len(numbers))
+print(sum(numbers))
+print(max(numbers))
+print(min(numbers))
+
+
+# create integer array
+import array
+nums = array.array('i',[1,2,3,4,5])
+print(nums[0])
+print(nums[4])
+
+#reverse array
+import array
+nums = array.array('i',[1,2,3,4,5])
+print(nums[::-1])
+
+# slicing
+import array
+nums = array.array('i',[5,10,15,20,25,30])
+print(nums[0:5])
+total_sum = 0
+total_sum += nums
+print("sum:",total_sum)
+      
+
+
+# 2 element
+import array
+nums = array.array('i',[1,2,3,4,5,6])
+print(nums[::2])
+
+# index2
+import array
+nums = array.array('i',[1,2,3,4,5])
+print(nums[:4])
+
+# slicing
+print(nums[-5:-1])# create integer array
+import array
+nums = array.array('i',[1,2,3,4,5])
+print(nums[0])
+print(nums[4])
+
+#reverse array
+import array
+nums = array.array('i',[1,2,3,4,5])
+print(nums[::-1])
+
+# slicing
+import array
+nums = array.array('i',[5,10,15,20,25,30])
+print(nums[0:5])
+total_sum = 0
+total_sum += nums
+print("sum:",total_sum)
+
+
+# 2 element
+import array
+nums = array.array('i',[1,2,3,4,5,6])
+print(nums[::2])
+
+# index2
+import array
+nums = array.array('i',[1,2,3,4,5])
+print(nums[:4])
+

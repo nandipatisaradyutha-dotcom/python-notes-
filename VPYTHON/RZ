@@ -1,0 +1,41 @@
+DATA TYPE:-
+Data type define the type of information/value a variable can hold.
+INT:-
+represents integer values (whole numbber).
+ex-9,34,-67 etc.
+FLOAT:-
+represents real numbers with decimal point.
+COMPLEX:-
+represents numbers with real part and imaginary part.
+Ex:- 4+9i,2+7i etc.
+BOOLEAN:-
+Statements whether true or false.
+STRING:-
+represents characters placed between 'X' OR "X" single quotes or double quotes.
+VARIABLE:-
+It is a container used to store information.
+Ex:-x=24
+    name=vinniy
+
+CONDITIONAL STATEMENTS:-
+The statements which permit you to implement various code blocks under certain conditions are known as conditional statements.
+IF STATEMENTS:-
+This takes place only when the given condition is true.
+EX:-
+Checking a grade
+score=95
+if:
+   score>90:
+   print("Excellent!You have earned an A.")
+   
+IF-ELSE STATEMENTS:-
+The statements provide an alternative path when the given statement is false.
+EX:-
+checking if a number is even or odd
+num=17
+if:
+   num%2==0:
+   print("num is an even number")
+
+IF-ELIF-ELSE Statements:-
+It is used when we have more than two positive outcomes.It executes the first block of code which is true amd ELSE is optional.

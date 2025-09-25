@@ -1,0 +1,29 @@
+def function_name():
+    greet()
+
+def greet_user(name):
+    print("hello,",name)
+greet_user("hero")
+
+def add(a,b):
+    print("sum is:",a+b)
+add(5,10)
+
+def introduce(name,age):
+    print(f"my name is {name} and i am {age} years old.")
+introduce(age = 18,name ="vinniy")
+    
+def greet(name="guest"):
+    print("hello.",name)
+greet()
+greet("sri")
+# 5
+a = [1,2,3,4,5]
+a.reverse()
+print(a)
+# 6
+a = "education"
+for ; ina :
+    is i=='a' or i=='e'  or i=='i'  or i=='o'  or i=='u'  
+    print(i)
+    

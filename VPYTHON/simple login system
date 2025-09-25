@@ -1,0 +1,33 @@
+username = "admin"
+password = "1234"
+
+input_username = input("enter username: ")
+input_password = input("enter password: ")
+
+if(input_username == username) & (input_password == password):
+    print("Access granted")
+else:
+    print("Access denied ")
+    
+    
+    
+    fruits = ['apple','banana','mango']
+print(fruits)
+
+fruits.append('orange')
+print(fruits)
+
+fruits = ['apple','banana','mango','orange']
+fruits.remove('banana')
+print(fruits)
+
+fruits[1] = 'grapes'
+print(fruits)
+
+fruits = ['apple','banana','mango','orange','grapes']
+print(fruits[0])
+print(fruits[-1])
+
+numbers = [2,5,9,1,7]
+numbers.sort()
+print(numbers)

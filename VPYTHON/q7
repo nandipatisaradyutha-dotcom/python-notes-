@@ -1,0 +1,11 @@
+a=float(input("enter your weight:"))
+b=float(input("enter your weight:"))
+bmi=(a/b*b)
+
+if(bmi>=0.0 and bmi<=50.0):
+    print("u are under weight")
+elif(bmi>50.0 and bmi<=80.0):
+    print("u are normal weight")
+elif(bmi>80):
+    print("u are over weight")
+    

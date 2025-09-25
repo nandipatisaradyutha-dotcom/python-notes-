@@ -1,0 +1,5 @@
+a=(input("enter a num:")
+if(a%2!=0)
+    print("it is a prime number")
+else:
+     print("not a prime num")

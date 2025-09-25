@@ -1,0 +1,6 @@
+x=int(input("Enter the first number:"))
+y=int(input("Enter the second number:"))
+quotient=x//y
+remainder=x%y
+print("quotient is:",quotient)
+print("Remainder is:",remainder)
